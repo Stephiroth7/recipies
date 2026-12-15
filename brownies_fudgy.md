@@ -2,15 +2,15 @@
 
 **INGREDIENTS**
 
-* 1 1/2 cup unsalted butter, melted
-* 3 cup granulated sugar
+* 1 ½ cup (343 g) unsalted butter, melted
+* 3 cup (545 g) granulated sugar
 * 6 eggs
-* 4 teaspoons vanilla extract
-* 1 1/2 cup all-purpose flour
-* 1/2 tsp baking soda
-* 1 1/2 cup unsweetened natural cocoa powder
-* 3/4 teaspoon salt, or to taste
-* 1 1/2 cups semi-sweet chocolate chunks, divided equally
+* 4 teaspoons (25g) vanilla extract
+* 1 ½ cup (198 g) all-purpose flour
+* ½ tsp baking soda
+* 1 ½ cup (185 g) unsweetened natural cocoa powder
+* ¾ teaspoon salt, or to taste
+* 1 ½ cups semi-sweet chocolate chunks, divided equally
 
 **PREPARATION:**
 
