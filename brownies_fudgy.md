@@ -2,15 +2,18 @@
 
 **INGREDIENTS**
 
-* 1 ½ cup (343 g) unsalted butter, melted
-* 3 cup (545 g) granulated sugar
-* 6 eggs
-* 4 teaspoons (25g) vanilla extract
-* 1 ½ cup (198 g) all-purpose flour
-* ½ tsp baking soda
-* 1 ½ cup (185 g) unsweetened natural cocoa powder
-* ¾ teaspoon salt, or to taste
-* 1 ½ cups semi-sweet chocolate chunks, divided equally
+| Ingredient                                  | Volume - 18 x 13 pan, 10 cups | Weight - 18 x 13 pan | Volume - quarter sheet 9 x 13 |   |
+|---------------------------------------------|-------------------------------|----------------------|-------------------------------|---|
+| unsalted butter, melted                     | 1 ½ cup                       | 343 g                | ¾ cup                         |   |
+| granulated white sugar                      | 3 cup                         | 545 g                | 1 ½ cup                       |   |
+| eggs (medium - large)                       | 6                             | 6                    | 3                             |   |
+| vanilla extract                             | 4 teaspoons                   | 25g                  | 2 teaspoons                   |   |
+| all-purpose flour                           | 1 ½ cup                       | 198 g                | ¾ cups                        |   |
+| baking soda                                 | ½ teaspoon                    | ½ teaspoon           | ½ teaspoon                    |   |
+| unsweetened natural cocoa powder            | 1 ½ cup                       | 185 g                | ¾ cups                        |   |
+| salt                                        | ¾ teaspoon                    | ¾ teaspoon           | ½ tsp                         |   |
+| semi-sweet chocolate chips, divided equally | 1 ½ cups                      |                      | ¾ cups                        |   |
+|                                             |                               |                      |                               |   |
 
 **PREPARATION:**
 
@@ -23,7 +26,7 @@ Preheat oven to 350F and spray a half sheet (18" x 13") baking pan with cooking 
 5. Add half chocolate chunks and stir to combine.
 6. Turn batter out into prepared pan (it will be thick) and smooth the top lightly with a spatula.
 7. Evenly sprinkle remaining chocolate chunks on top, lightly pushing them down so they adhere.
-8. Bake for about 30 - 35 minutes or until the edges are set and a toothpick inserted in the center comes out clean or with a few moist crumbs, but no batter. 
+8. Bake for about 30 - 35 minutes (for full recipe) or 20 - 25 minutes (for quarter sheet), until the edges are set and a toothpick inserted in the center comes out clean or with a few moist crumbs, but no batter. 
 
 
 NOTES:
